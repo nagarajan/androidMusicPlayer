@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ======================================================
+         BASE (never used directly)
+         ====================================================== -->
+    <style name="Theme.MusicPlayer.Base" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <!-- Override Material's default green colorPrimary so the system media widget
+             never shows green icons. Each concrete theme overrides this with its own accent. -->
+        <item name="colorPrimary">#B39DDB</item>
+        <item name="colorPrimaryDark">#0E0E14</item>
+        <item name="colorAccent">#B39DDB</item>
+    </style>
+
+    <!-- ======================================================
+         DARK THEMES  (pastel accents on near-black backgrounds)
+         ====================================================== -->
+
+    <!-- Dark Lavender -->
+    <style name="Theme.MusicPlayer.Dark.Lavender" parent="Theme.MusicPlayer.Base">
+        <item name="colorBgPrimary">#0E0E14</item>
+        <item name="colorBgSurface">#18181F</item>
+        <item name="colorBgElevated">#22222C</item>
+        <item name="colorAccentMain">#B39DDB</item>   <!-- pastel purple -->
+        <item name="colorTextPrimary">#EEEEF5</item>
+        <item name="colorTextSecondary">#9898A8</item>
+        <item name="colorTextHint">#55555F</item>
+        <item name="colorDivider">#2A2A34</item>
+        <item name="colorSelectedBg">#221E2E</item>
+        <item name="colorOnAccent">#0E0E14</item>
+        <item name="isLightTheme">false</item>
+        <item name="colorPrimary">#B39DDB</item>
+        <item name="colorPrimaryDark">#0E0E14</item>
+        <item name="colorAccent">#B39DDB</item>
+        <item name="android:colorBackground">#0E0E14</item>
+        <item name="android:statusBarColor">#18181F</item>
+        <item name="android:navigationBarColor">#0E0E14</item>
+        <item name="android:textColorPrimary">#EEEEF5</item>
+        <item name="android:textColorSecondary">#9898A8</item>
+    </style>
+
+    <!-- Dark Rose -->
+    <style name="Theme.MusicPlayer.Dark.Rose" parent="Theme.MusicPlayer.Base">
+        <item name="colorBgPrimary">#140E0E</item>
+        <item name="colorBgSurface">#1F1717</item>
+        <item name="colorBgElevated">#2A2020</item>
+        <item name="colorAccentMain">#EF9A9A</item>   <!-- pastel rose -->
+        <item name="colorTextPrimary">#F5EEEE</item>
+        <item name="colorTextSecondary">#A89898</item>
+        <item name="colorTextHint">#5F5555</item>
+        <item name="colorDivider">#342A2A</item>
+        <item name="colorSelectedBg">#2E1E1E</item>
+        <item name="colorOnAccent">#140E0E</item>
+        <item name="isLightTheme">false</item>
+        <item name="colorPrimary">#EF9A9A</item>
+        <item name="colorPrimaryDark">#140E0E</item>
+        <item name="colorAccent">#EF9A9A</item>
+        <item name="android:colorBackground">#140E0E</item>
+        <item name="android:statusBarColor">#1F1717</item>
+        <item name="android:navigationBarColor">#140E0E</item>
+        <item name="android:textColorPrimary">#F5EEEE</item>
+        <item name="android:textColorSecondary">#A89898</item>
+    </style>
+
+    <!-- Dark Mint -->
+    <style name="Theme.MusicPlayer.Dark.Mint" parent="Theme.MusicPlayer.Base">
+        <item name="colorBgPrimary">#0C1210</item>
+        <item name="colorBgSurface">#161E1A</item>
+        <item name="colorBgElevated">#1E2822</item>
+        <item name="colorAccentMain">#80CBC4</item>   <!-- pastel teal -->
+        <item name="colorTextPrimary">#EBF5F3</item>
+        <item name="colorTextSecondary">#8AA8A4</item>
+        <item name="colorTextHint">#4A5E5A</item>
+        <item name="colorDivider">#1E2E2A</item>
+        <item name="colorSelectedBg">#162422</item>
+        <item name="colorOnAccent">#0C1210</item>
+        <item name="isLightTheme">false</item>
+        <item name="colorPrimary">#80CBC4</item>
+        <item name="colorPrimaryDark">#0C1210</item>
+        <item name="colorAccent">#80CBC4</item>
+        <item name="android:colorBackground">#0C1210</item>
+        <item name="android:statusBarColor">#161E1A</item>
+        <item name="android:navigationBarColor">#0C1210</item>
+        <item name="android:textColorPrimary">#EBF5F3</item>
+        <item name="android:textColorSecondary">#8AA8A4</item>
+    </style>
+
+    <!-- Dark Peach -->
+    <style name="Theme.MusicPlayer.Dark.Peach" parent="Theme.MusicPlayer.Base">
+        <item name="colorBgPrimary">#131008</item>
+        <item name="colorBgSurface">#1E1A10</item>
+        <item name="colorBgElevated">#28231A</item>
+        <item name="colorAccentMain">#FFCC80</item>   <!-- pastel amber -->
+        <item name="colorTextPrimary">#F5F2EB</item>
+        <item name="colorTextSecondary">#A8A090</item>
+        <item name="colorTextHint">#5F5848</item>
+        <item name="colorDivider">#302A1A</item>
+        <item name="colorSelectedBg">#2A2210</item>
+        <item name="colorOnAccent">#131008</item>
+        <item name="isLightTheme">false</item>
+        <item name="colorPrimary">#FFCC80</item>
+        <item name="colorPrimaryDark">#131008</item>
+        <item name="colorAccent">#FFCC80</item>
+        <item name="android:colorBackground">#131008</item>
+        <item name="android:statusBarColor">#1E1A10</item>
+        <item name="android:navigationBarColor">#131008</item>
+        <item name="android:textColorPrimary">#F5F2EB</item>
+        <item name="android:textColorSecondary">#A8A090</item>
+    </style>
+
+    <!-- ======================================================
+         LIGHT THEMES  (pastel accents on off-white backgrounds)
+         ====================================================== -->
+
+    <!-- Light Lavender -->
+    <style name="Theme.MusicPlayer.Light.Lavender" parent="Theme.MusicPlayer.Base">
+        <item name="colorBgPrimary">#F3F0FA</item>
+        <item name="colorBgSurface">#FFFFFF</item>
+        <item name="colorBgElevated">#EDE8F7</item>
+        <item name="colorAccentMain">#7C4DCC</item>   <!-- deeper pastel purple for light bg -->
+        <item name="colorTextPrimary">#1A1428</item>
+        <item name="colorTextSecondary">#665880</item>
+        <item name="colorTextHint">#AAA0C0</item>
+        <item name="colorDivider">#E0D8F0</item>
+        <item name="colorSelectedBg">#E8E0F8</item>
+        <item name="colorOnAccent">#FFFFFF</item>
+        <item name="isLightTheme">true</item>
+        <item name="colorPrimary">#7C4DCC</item>
+        <item name="colorPrimaryDark">#F3F0FA</item>
+        <item name="colorAccent">#7C4DCC</item>
+        <item name="android:colorBackground">#F3F0FA</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#F3F0FA</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">#1A1428</item>
+        <item name="android:textColorSecondary">#665880</item>
+    </style>
+
+    <!-- Light Rose -->
+    <style name="Theme.MusicPlayer.Light.Rose" parent="Theme.MusicPlayer.Base">
+        <item name="colorBgPrimary">#FAF0F0</item>
+        <item name="colorBgSurface">#FFFFFF</item>
+        <item name="colorBgElevated">#F7E8E8</item>
+        <item name="colorAccentMain">#C62828</item>   <!-- deeper pastel rose for light bg -->
+        <item name="colorTextPrimary">#281414</item>
+        <item name="colorTextSecondary">#805858</item>
+        <item name="colorTextHint">#C0A0A0</item>
+        <item name="colorDivider">#F0DADA</item>
+        <item name="colorSelectedBg">#F8E0E0</item>
+        <item name="colorOnAccent">#FFFFFF</item>
+        <item name="isLightTheme">true</item>
+        <item name="colorPrimary">#C62828</item>
+        <item name="colorPrimaryDark">#FAF0F0</item>
+        <item name="colorAccent">#C62828</item>
+        <item name="android:colorBackground">#FAF0F0</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#FAF0F0</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">#281414</item>
+        <item name="android:textColorSecondary">#805858</item>
+    </style>
+
+    <!-- Light Mint -->
+    <style name="Theme.MusicPlayer.Light.Mint" parent="Theme.MusicPlayer.Base">
+        <item name="colorBgPrimary">#EEF7F6</item>
+        <item name="colorBgSurface">#FFFFFF</item>
+        <item name="colorBgElevated">#E0F2F0</item>
+        <item name="colorAccentMain">#00796B</item>   <!-- deeper teal for light bg -->
+        <item name="colorTextPrimary">#0E2420</item>
+        <item name="colorTextSecondary">#407870</item>
+        <item name="colorTextHint">#90B8B4</item>
+        <item name="colorDivider">#D0ECEA</item>
+        <item name="colorSelectedBg">#D8F0EE</item>
+        <item name="colorOnAccent">#FFFFFF</item>
+        <item name="isLightTheme">true</item>
+        <item name="colorPrimary">#00796B</item>
+        <item name="colorPrimaryDark">#EEF7F6</item>
+        <item name="colorAccent">#00796B</item>
+        <item name="android:colorBackground">#EEF7F6</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#EEF7F6</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">#0E2420</item>
+        <item name="android:textColorSecondary">#407870</item>
+    </style>
+
+    <!-- Light Peach -->
+    <style name="Theme.MusicPlayer.Light.Peach" parent="Theme.MusicPlayer.Base">
+        <item name="colorBgPrimary">#FDF6EC</item>
+        <item name="colorBgSurface">#FFFFFF</item>
+        <item name="colorBgElevated">#FAF0E0</item>
+        <item name="colorAccentMain">#E65100</item>   <!-- deep amber/orange for light bg -->
+        <item name="colorTextPrimary">#281C08</item>
+        <item name="colorTextSecondary">#806040</item>
+        <item name="colorTextHint">#C0A880</item>
+        <item name="colorDivider">#F0E4C8</item>
+        <item name="colorSelectedBg">#FAE8CC</item>
+        <item name="colorOnAccent">#FFFFFF</item>
+        <item name="isLightTheme">true</item>
+        <item name="colorPrimary">#E65100</item>
+        <item name="colorPrimaryDark">#FDF6EC</item>
+        <item name="colorAccent">#E65100</item>
+        <item name="android:colorBackground">#FDF6EC</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#FDF6EC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">#281C08</item>
+        <item name="android:textColorSecondary">#806040</item>
+    </style>
+
+    <!-- Default (alias to Dark Lavender) -->
+    <style name="Theme.MusicPlayer" parent="Theme.MusicPlayer.Dark.Lavender" />
+
+</resources>

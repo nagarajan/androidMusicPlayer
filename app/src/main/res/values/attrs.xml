@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="colorBgPrimary" format="color" />
+    <attr name="colorBgSurface" format="color" />
+    <attr name="colorBgElevated" format="color" />
+    <attr name="colorAccentMain" format="color" />
+    <attr name="colorTextPrimary" format="color" />
+    <attr name="colorTextSecondary" format="color" />
+    <attr name="colorTextHint" format="color" />
+    <attr name="colorDivider" format="color" />
+    <attr name="colorSelectedBg" format="color" />
+    <attr name="colorOnAccent" format="color" />
+    <attr name="isLightTheme" format="boolean" />
+</resources>

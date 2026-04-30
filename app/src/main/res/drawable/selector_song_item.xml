@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Background colors are applied programmatically via ThemeManager attrs -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <color android:color="?attr/colorSelectedBg" />
+    </item>
+    <item android:state_pressed="true">
+        <color android:color="?attr/colorBgElevated" />
+    </item>
+    <item>
+        <color android:color="@android:color/transparent" />
+    </item>
+</selector>
